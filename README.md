@@ -53,6 +53,7 @@ src/main/java
         ├── controladores
         ├── dto
         └── mapeadores
+```
 
 ## 💾 Persistencia y base de datos
 
